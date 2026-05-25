@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authvync",
+        "uuid": 397992,
+        "checksum": "b38zdc"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
